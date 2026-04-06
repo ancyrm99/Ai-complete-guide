@@ -6,7 +6,7 @@ Comprehensive guide covering AI in website development, from foundational concep
 A complete guide on using Artificial Intelligence in website development, covering fundamentals, practical applications, and future trends.
 
 ## 🎨 Design & Resources
-Figma design link: [[View Design](https://figma.com/your-link-here](https://www.figma.com/make/WJyLpfVlnxCYY6abXbtzLa/Create-Website-with-Images?fullscreen=1&t=2euW8Fkze5KklC9P-1))
+Figma design link: [View Design][(https://figma.com/your-link-here](https://www.figma.com/make/WJyLpfVlnxCYY6abXbtzLa/Create-Website-with-Images?fullscreen=1&t=2euW8Fkze5KklC9P-1)](https://www.figma.com/make/WJyLpfVlnxCYY6abXbtzLa/Create-Website-with-Images?fullscreen=1&t=2euW8Fkze5KklC9P-1)
 
 ## ✨ Features
 - AI fundamentals explained
